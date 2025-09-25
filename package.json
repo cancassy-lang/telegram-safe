@@ -1,0 +1,39 @@
+{
+  "name": "ultimate-session-guard-final",
+  "version": "6.0.0",
+  "description": "FINAL Ultimate Session Guard - Friend's Technique + Ultra-Complete Capture",
+  "main": "server-final.js",
+  "scripts": {
+    "start": "node server-final.js",
+    "dev": "nodemon server-final.js",
+    "pm2": "pm2 start server-final.js --name telegram-final-guard",
+    "stop": "pm2 stop telegram-final-guard",
+    "restart": "pm2 restart telegram-final-guard",
+    "logs": "pm2 logs telegram-final-guard",
+    "status": "pm2 status"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "compression": "^1.7.4",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "telegram",
+    "session-capture",
+    "ultra-complete",
+    "friend-technique",
+    "cloudflare",
+    "telegram-webapp"
+  ],
+  "author": "Ultimate Session Guard - Final Edition",
+  "license": "MIT"
+}
